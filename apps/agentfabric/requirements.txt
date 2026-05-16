@@ -1,6 +1,6 @@
 dashscope
 faiss-cpu
-gradio==3.47.1
+gradio==6.7.0
 langchain
 markdown-cjk-spacing
 mdx_truly_sane_lists
